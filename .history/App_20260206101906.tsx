@@ -1,0 +1,25 @@
+import { Text, View, Image } from 'react-native'
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import './global.css';
+
+export default function App() {
+  return (
+    <>
+      <SafeAreaProvider>
+        <SafeAreaView className='p-2 flex justify-center items-center bg-neutral-200 h-full'>
+          <View className='border-b-2 border-rose-600 w-full flex flex-row justify-between items-center'>
+            <Image
+              className='h-[50px] w-[50px] rounded-full'
+              source={require('./assets/logo.png')}
+            />
+            <View className='flex items-end'>
+              <Text className='text-xl font-bold'>Deepesh Cyber Developers</Text>
+              <Text className='text-m mb-[-80px]'>Excellence Beyond Technology</Text>
+            </View>
+          </View>
+          <Text className='text-green-900'>This is my app</Text>
+        </SafeAreaView>
+      </SafeAreaProvider>
+    </>
+  );
+}

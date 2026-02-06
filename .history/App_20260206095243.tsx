@@ -1,0 +1,16 @@
+import { ScreenContent } from 'components/ScreenContent';
+import { StatusBar } from 'expo-status-bar';
+import { SafeAreaView, Text } from 'react-native'
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+
+import './global.css';
+
+export default function App() {
+  return (
+    <>
+    <SafeAreaProvider>
+      <SafeAreaView></SafeAreaView>
+    </SafeAreaProvider>
+    </>
+  );
+}
